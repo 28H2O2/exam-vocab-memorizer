@@ -1,0 +1,265 @@
+@import "tailwindcss";
+
+/* 
+  学术英语社科考试单词记忆助手 - 精炼学术阅读室美学
+  遵循 frontend-design：大胆却克制的审美方向 + 独特字体
+  遵循 huashu-design：反 slop（无紫渐变、无 emoji 堆、无无意义装饰）、一个 accent 贯穿、serif 词头 120% 细节
+*/
+
+:root {
+  /* 温暖羊皮纸米 + 深墨 + 单 accent（teal 进步 / amber 提醒） */
+  --bg: #f8f5f0;
+  --bg-elev: #fffdf8;
+  --ink: #1f2937;
+  --ink-muted: #4b5563;
+  --border: #e7e2d9;
+  --accent: #0f766e;      /* teal-700 冷静专业 */
+  --accent-2: #b45309;    /* amber-700 提醒 */
+  --success: #15803d;
+  --danger: #b91c1c;
+
+  /* 字体：词头用优雅衬线（书卷气助记忆），UI 精炼无衬线 */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "EB Garamond", "Newsreader", Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0f172a;
+  --bg-elev: #1e2937;
+  --ink: #f1f5f9;
+  --ink-muted: #94a3b8;
+  --border: #334155;
+  --accent: #14b8a6;
+  --accent-2: #f59e0b;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 词头专用：大而美、带呼吸感的衬线 */
+.word {
+  font-family: var(--font-serif);
+  font-feature-settings: "tnum" 1;
+  letter-spacing: -0.02em;
+}
+
+/* 精致卡片（生产级，无 slop 圆角+彩边） */
+.card {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 10px 15px -3px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s cubic-bezier(0.23, 1, 0.32, 1), 
+              box-shadow 0.2s cubic-bezier(0.23, 1, 0.32, 1),
+              border-color 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.06), 0 20px 25px -5px rgba(0, 0, 0, 0.08);
+}
+
+.dark .card {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3), 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+}
+
+/* 闪卡翻转容器 */
+.flashcard-container {
+  perspective: 1200px;
+}
+
+.flashcard {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.23, 1.0, 0.32, 1);
+}
+
+.flashcard.flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 2rem;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+}
+
+.flashcard-back {
+  transform: rotateY(180deg);
+}
+
+/* 漂亮的 pill / 标签（信息密度高但不吵） */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.pill.active {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+
+/* 进度环 */
+.progress-ring {
+  transition: stroke-dashoffset 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* 按钮统一（克制、专业） */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-elev);
+  color: var(--ink);
+  transition: all 0.15s cubic-bezier(0.23, 1, 0.32, 1);
+  cursor: pointer;
+  user-select: none;
+}
+
+.btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+
+.btn-primary:hover {
+  filter: brightness(0.95);
+  color: white;
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: transparent;
+}
+
+.btn-ghost:hover {
+  background: var(--bg);
+  border-color: var(--border);
+}
+
+/* 模式切换（segmented） */
+.mode-switch {
+  display: inline-flex;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 4px;
+}
+
+.mode-switch button {
+  padding: 6px 18px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 999px;
+  color: var(--ink-muted);
+  transition: all 0.15s;
+}
+
+.mode-switch button.active {
+  background: var(--bg-elev);
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+
+/* 搜索与输入 */
+.input {
+  width: 100%;
+  padding: 10px 14px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-size: 14px;
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.input:focus {
+  border-color: var(--accent);
+}
+
+/* 详情 modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  padding: 1rem;
+}
+
+.modal-content {
+  width: 100%;
+  max-width: 520px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+/* 键盘提示小标签 */
+.kbd {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 1px 5px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--ink-muted);
+}
+
+/* 响应式与可访问 */
+@media (max-width: 768px) {
+  .flashcard-face {
+    padding: 1.75rem 1.25rem;
+    min-height: 260px;
+  }
+  .word {
+    font-size: clamp(2rem, 9vw, 2.75rem) !important;
+  }
+}
+
+/* 打印友好 */
+@media print {
+  .no-print { display: none !important; }
+}
