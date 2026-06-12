@@ -1,0 +1,2423 @@
+[
+  {
+    "id": "1-maximizing-0",
+    "unit": 1,
+    "word": "maximizing",
+    "meaning": "最大化",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-assume-1",
+    "unit": 1,
+    "word": "assume",
+    "meaning": "假定；认为",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-marginal-2",
+    "unit": 1,
+    "word": "marginal",
+    "meaning": "边际的；微小的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-rational-3",
+    "unit": 1,
+    "word": "rational",
+    "meaning": "理性的；合理的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-allocate-4",
+    "unit": 1,
+    "word": "allocate",
+    "meaning": "分配；配置",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-summarizing-5",
+    "unit": 1,
+    "word": "summarizing",
+    "meaning": "总结；概括",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-adjustments-6",
+    "unit": 1,
+    "word": "adjustments",
+    "meaning": "调整",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-phenomenon-7",
+    "unit": 1,
+    "word": "phenomenon",
+    "meaning": "现象",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-principles-8",
+    "unit": 1,
+    "word": "principles",
+    "meaning": "原则；原理",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-analysis-9",
+    "unit": 1,
+    "word": "analysis",
+    "meaning": "分析",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-in turn-10",
+    "unit": 1,
+    "word": "in turn",
+    "meaning": "依次；转而",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-rolls around-11",
+    "unit": 1,
+    "word": "rolls around",
+    "meaning": "到来；周而复始",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-shades of gray-12",
+    "unit": 1,
+    "word": "shades of gray",
+    "meaning": "灰色地带；并非非黑即白",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-by contrast-13",
+    "unit": 1,
+    "word": "by contrast",
+    "meaning": "相比之下",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-rarely black and white-14",
+    "unit": 1,
+    "word": "rarely black and white",
+    "meaning": "很少是非黑即白的",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-blew off-15",
+    "unit": 1,
+    "word": "blew off",
+    "meaning": "忽视；放弃；爽约",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-encounter-16",
+    "unit": 1,
+    "word": "encounter",
+    "meaning": "遇到；遭遇",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-yield-17",
+    "unit": 1,
+    "word": "yield",
+    "meaning": "产生；带来；屈服",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-induces-18",
+    "unit": 1,
+    "word": "induces",
+    "meaning": "诱导；导致",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-regarding-19",
+    "unit": 1,
+    "word": "regarding",
+    "meaning": "关于",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-alter-20",
+    "unit": 1,
+    "word": "alter",
+    "meaning": "改变",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-probability-21",
+    "unit": 1,
+    "word": "probability",
+    "meaning": "概率；可能性",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-adverse-22",
+    "unit": 1,
+    "word": "adverse",
+    "meaning": "不利的；有害的",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-speculation-23",
+    "unit": 1,
+    "word": "speculation",
+    "meaning": "推测；投机",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-achieve an objective-24",
+    "unit": 1,
+    "word": "achieve an objective",
+    "meaning": "实现目标",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-maximize profits-25",
+    "unit": 1,
+    "word": "maximize profits",
+    "meaning": "利润最大化",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-black and white-26",
+    "unit": 1,
+    "word": "black and white",
+    "meaning": "黑白分明；非此即彼",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-the existing plan of action-27",
+    "unit": 1,
+    "word": "the existing plan of action",
+    "meaning": "现有行动方案",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-ample opportunity-28",
+    "unit": 1,
+    "word": "ample opportunity",
+    "meaning": "充足机会",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-go so far as to…-29",
+    "unit": 1,
+    "word": "go so far as to…",
+    "meaning": "甚至到……的程度",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-unintended consequences-30",
+    "unit": 1,
+    "word": "unintended consequences",
+    "meaning": "意外后果",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-wear a seat belt-31",
+    "unit": 1,
+    "word": "wear a seat belt",
+    "meaning": "系安全带",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-the end of the story-32",
+    "unit": 1,
+    "word": "the end of the story",
+    "meaning": "事情到此结束",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-drive attentively-33",
+    "unit": 1,
+    "word": "drive attentively",
+    "meaning": "专心驾驶",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-a classic question-34",
+    "unit": 1,
+    "word": "a classic question",
+    "meaning": "经典问题",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-generate public concern-35",
+    "unit": 1,
+    "word": "generate public concern",
+    "meaning": "引发公众关切",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-attaining-36",
+    "unit": 1,
+    "word": "attaining",
+    "meaning": "达到；获得",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-motivation-37",
+    "unit": 1,
+    "word": "motivation",
+    "meaning": "动机；动力",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-survey-38",
+    "unit": 1,
+    "word": "survey",
+    "meaning": "调查",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-retaining-39",
+    "unit": 1,
+    "word": "retaining",
+    "meaning": "保留；保持",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-formula-40",
+    "unit": 1,
+    "word": "formula",
+    "meaning": "公式；方法",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-predict-41",
+    "unit": 1,
+    "word": "predict",
+    "meaning": "预测",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-demonstrated-42",
+    "unit": 1,
+    "word": "demonstrated",
+    "meaning": "证明；展示",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-outcome-43",
+    "unit": 1,
+    "word": "outcome",
+    "meaning": "结果",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-component-44",
+    "unit": 1,
+    "word": "component",
+    "meaning": "组成部分",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-participation-45",
+    "unit": 1,
+    "word": "participation",
+    "meaning": "参与",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-high expectations-46",
+    "unit": 1,
+    "word": "high expectations",
+    "meaning": "高期望",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-take / have / shoulder responsibility-47",
+    "unit": 1,
+    "word": "take / have / shoulder responsibility",
+    "meaning": "承担责任",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-held in high esteem-48",
+    "unit": 1,
+    "word": "held in high esteem",
+    "meaning": "备受尊敬",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-fosters / inspires / generates motivation-49",
+    "unit": 1,
+    "word": "fosters / inspires / generates motivation",
+    "meaning": "培养/激发/产生动力",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-flexible schedule-50",
+    "unit": 1,
+    "word": "flexible schedule",
+    "meaning": "弹性日程",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-accomplish / fulfill the mission-51",
+    "unit": 1,
+    "word": "accomplish / fulfill the mission",
+    "meaning": "完成使命",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-business performance-52",
+    "unit": 1,
+    "word": "business performance",
+    "meaning": "业务表现",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "1-significant accomplishment-53",
+    "unit": 1,
+    "word": "significant accomplishment",
+    "meaning": "重大成就",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 1 voc.docx"
+  },
+  {
+    "id": "2-approach-54",
+    "unit": 2,
+    "word": "approach",
+    "meaning": "方法；处理方式",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-features-55",
+    "unit": 2,
+    "word": "features",
+    "meaning": "特征；特点",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-objectivity-56",
+    "unit": 2,
+    "word": "objectivity",
+    "meaning": "客观性",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-evolution-57",
+    "unit": 2,
+    "word": "evolution",
+    "meaning": "演变；进化",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-substitute-58",
+    "unit": 2,
+    "word": "substitute",
+    "meaning": "替代物；替代",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-equation-59",
+    "unit": 2,
+    "word": "equation",
+    "meaning": "方程；等式",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-manipulating-60",
+    "unit": 2,
+    "word": "manipulating",
+    "meaning": "操纵；处理",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-flexible-61",
+    "unit": 2,
+    "word": "flexible",
+    "meaning": "灵活的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-subsequent-62",
+    "unit": 2,
+    "word": "subsequent",
+    "meaning": "随后的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-challenging-63",
+    "unit": 2,
+    "word": "challenging",
+    "meaning": "有挑战性的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-arcane-64",
+    "unit": 2,
+    "word": "arcane",
+    "meaning": "晦涩难懂的",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-address-65",
+    "unit": 2,
+    "word": "address",
+    "meaning": "处理；论及",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-approach-66",
+    "unit": 2,
+    "word": "approach",
+    "meaning": "方法；接近",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-devise-67",
+    "unit": 2,
+    "word": "devise",
+    "meaning": "设计；想出",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-odd-68",
+    "unit": 2,
+    "word": "odd",
+    "meaning": "奇怪的",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-accustomed-69",
+    "unit": 2,
+    "word": "accustomed",
+    "meaning": "习惯于",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-motivated-70",
+    "unit": 2,
+    "word": "motivated",
+    "meaning": "有动机的；受激励的",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-manipulate-71",
+    "unit": 2,
+    "word": "manipulate",
+    "meaning": "操纵；操作",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-depresses-72",
+    "unit": 2,
+    "word": "depresses",
+    "meaning": "压低；抑制",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-persists-73",
+    "unit": 2,
+    "word": "persists",
+    "meaning": "持续；坚持",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-address a subject-74",
+    "unit": 2,
+    "word": "address a subject",
+    "meaning": "处理/讨论一个主题",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-devise / develop / verify / refute a theory-75",
+    "unit": 2,
+    "word": "devise / develop / verify / refute a theory",
+    "meaning": "提出/发展/验证/反驳理论",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-generate / collect data-76",
+    "unit": 2,
+    "word": "generate / collect data",
+    "meaning": "生成/收集数据",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-manipulate policy-77",
+    "unit": 2,
+    "word": "manipulate policy",
+    "meaning": "操纵政策",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-depress standards-78",
+    "unit": 2,
+    "word": "depress standards",
+    "meaning": "降低标准",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-exert friction on…-79",
+    "unit": 2,
+    "word": "exert friction on…",
+    "meaning": "对……施加摩擦力/阻力",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-omit details-80",
+    "unit": 2,
+    "word": "omit details",
+    "meaning": "省略细节",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-pose a choice-81",
+    "unit": 2,
+    "word": "pose a choice",
+    "meaning": "提出选择；造成抉择",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-strategy-82",
+    "unit": 2,
+    "word": "strategy",
+    "meaning": "策略",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-implications-83",
+    "unit": 2,
+    "word": "implications",
+    "meaning": "影响；含义",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-context-84",
+    "unit": 2,
+    "word": "context",
+    "meaning": "背景；语境",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-proportion-85",
+    "unit": 2,
+    "word": "proportion",
+    "meaning": "比例",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-adjusted-86",
+    "unit": 2,
+    "word": "adjusted",
+    "meaning": "调整后的",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-underlying-87",
+    "unit": 2,
+    "word": "underlying",
+    "meaning": "潜在的；根本的",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-majority-88",
+    "unit": 2,
+    "word": "majority",
+    "meaning": "多数",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-interact-89",
+    "unit": 2,
+    "word": "interact",
+    "meaning": "互动；相互作用",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-assess-90",
+    "unit": 2,
+    "word": "assess",
+    "meaning": "评估",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-preliminary-91",
+    "unit": 2,
+    "word": "preliminary",
+    "meaning": "初步的",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-adjust their behavior-92",
+    "unit": 2,
+    "word": "adjust their behavior",
+    "meaning": "调整他们的行为",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-the underlying assumption-93",
+    "unit": 2,
+    "word": "the underlying assumption",
+    "meaning": "潜在/基本假设",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-end up with…-94",
+    "unit": 2,
+    "word": "end up with…",
+    "meaning": "最终得到……",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-revel in…-95",
+    "unit": 2,
+    "word": "revel in…",
+    "meaning": "陶醉于……；享受……",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-It is a long stretch from A to B-96",
+    "unit": 2,
+    "word": "It is a long stretch from A to B",
+    "meaning": "从 A 到 B 有很大差距",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "2-the wary majority-97",
+    "unit": 2,
+    "word": "the wary majority",
+    "meaning": "谨慎的大多数",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 2 Voc.docx"
+  },
+  {
+    "id": "3-intervention-98",
+    "unit": 3,
+    "word": "intervention",
+    "meaning": "干预",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-psychological-99",
+    "unit": 3,
+    "word": "psychological",
+    "meaning": "心理的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-fluctuations-100",
+    "unit": 3,
+    "word": "fluctuations",
+    "meaning": "波动",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-inevitable-101",
+    "unit": 3,
+    "word": "inevitable",
+    "meaning": "不可避免的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-facilitate-102",
+    "unit": 3,
+    "word": "facilitate",
+    "meaning": "促进；使便利",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-process-103",
+    "unit": 3,
+    "word": "process",
+    "meaning": "过程；处理",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-advocate-104",
+    "unit": 3,
+    "word": "advocate",
+    "meaning": "倡导；主张",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-temporarily-105",
+    "unit": 3,
+    "word": "temporarily",
+    "meaning": "暂时地",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-dynamic-106",
+    "unit": 3,
+    "word": "dynamic",
+    "meaning": "动态的；充满活力的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-availability-107",
+    "unit": 3,
+    "word": "availability",
+    "meaning": "可获得性",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-cyclical unemployment-108",
+    "unit": 3,
+    "word": "cyclical unemployment",
+    "meaning": "周期性失业",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-job search-109",
+    "unit": 3,
+    "word": "job search",
+    "meaning": "找工作；求职",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-some degree of unemployment-110",
+    "unit": 3,
+    "word": "some degree of unemployment",
+    "meaning": "某种程度的失业",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-a period of unemployment-111",
+    "unit": 3,
+    "word": "a period of unemployment",
+    "meaning": "失业期",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-job loss-112",
+    "unit": 3,
+    "word": "job loss",
+    "meaning": "失去工作；失业",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-fluctuations in unemployment-113",
+    "unit": 3,
+    "word": "fluctuations in unemployment",
+    "meaning": "失业波动",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-job opening-114",
+    "unit": 3,
+    "word": "job opening",
+    "meaning": "职位空缺",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-natural rate of unemployment-115",
+    "unit": 3,
+    "word": "natural rate of unemployment",
+    "meaning": "自然失业率",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-job vacancy-116",
+    "unit": 3,
+    "word": "job vacancy",
+    "meaning": "职位空缺",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-job candidate-117",
+    "unit": 3,
+    "word": "job candidate",
+    "meaning": "求职者；候选人",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-disseminated-118",
+    "unit": 3,
+    "word": "disseminated",
+    "meaning": "传播；散布",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-stimulates-119",
+    "unit": 3,
+    "word": "stimulates",
+    "meaning": "刺激；促进",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-facilitate-120",
+    "unit": 3,
+    "word": "facilitate",
+    "meaning": "促进；使便利",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-inherent-121",
+    "unit": 3,
+    "word": "inherent",
+    "meaning": "固有的；内在的",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-contend-122",
+    "unit": 3,
+    "word": "contend",
+    "meaning": "主张；争辩",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-immutable-123",
+    "unit": 3,
+    "word": "immutable",
+    "meaning": "不可改变的",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-profoundly-124",
+    "unit": 3,
+    "word": "profoundly",
+    "meaning": "深刻地",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-distressing event-125",
+    "unit": 3,
+    "word": "distressing event",
+    "meaning": "令人痛苦的事件",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-labor earnings-126",
+    "unit": 3,
+    "word": "labor earnings",
+    "meaning": "劳动收入",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-maintain standard of living-127",
+    "unit": 3,
+    "word": "maintain standard of living",
+    "meaning": "维持生活水平",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-personal accomplishments-128",
+    "unit": 3,
+    "word": "personal accomplishments",
+    "meaning": "个人成就",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-suffer economic hardship-129",
+    "unit": 3,
+    "word": "suffer economic hardship",
+    "meaning": "遭受经济困难",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-laid-off workers-130",
+    "unit": 3,
+    "word": "laid-off workers",
+    "meaning": "下岗/被裁工人",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-ease the transition-131",
+    "unit": 3,
+    "word": "ease the transition",
+    "meaning": "缓解过渡；使过渡更容易",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-cut back on production-132",
+    "unit": 3,
+    "word": "cut back on production",
+    "meaning": "削减生产",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-sectoral shifts-133",
+    "unit": 3,
+    "word": "sectoral shifts",
+    "meaning": "部门/行业转移",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-the end results-134",
+    "unit": 3,
+    "word": "the end results",
+    "meaning": "最终结果",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-declining industries-135",
+    "unit": 3,
+    "word": "declining industries",
+    "meaning": "衰退行业",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-newspaper ads-136",
+    "unit": 3,
+    "word": "newspaper ads",
+    "meaning": "报纸广告",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-Internet job sites-137",
+    "unit": 3,
+    "word": "Internet job sites",
+    "meaning": "互联网求职网站",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-university placement offices-138",
+    "unit": 3,
+    "word": "university placement offices",
+    "meaning": "大学就业安置办公室",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-headhunters-139",
+    "unit": 3,
+    "word": "headhunters",
+    "meaning": "猎头",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-job openings-140",
+    "unit": 3,
+    "word": "job openings",
+    "meaning": "职位空缺",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-job candidates-141",
+    "unit": 3,
+    "word": "job candidates",
+    "meaning": "求职者；候选人",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-on-the-job / in-service training-142",
+    "unit": 3,
+    "word": "on-the-job / in-service training",
+    "meaning": "在职培训",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-government-run-143",
+    "unit": 3,
+    "word": "government-run",
+    "meaning": "政府运营的",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-campaign for office-144",
+    "unit": 3,
+    "word": "campaign for office",
+    "meaning": "竞选公职",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-vary substantially-145",
+    "unit": 3,
+    "word": "vary substantially",
+    "meaning": "差别很大",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-year-to-year fluctuations-146",
+    "unit": 3,
+    "word": "year-to-year fluctuations",
+    "meaning": "年度变化",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-the ups and downs of economic activity-147",
+    "unit": 3,
+    "word": "the ups and downs of economic activity",
+    "meaning": "经济活动的上下波动",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-the churning of the labor force-148",
+    "unit": 3,
+    "word": "the churning of the labor force",
+    "meaning": "劳动力流动",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-a well-functioning and dynamic economy-149",
+    "unit": 3,
+    "word": "a well-functioning and dynamic economy",
+    "meaning": "运行良好且充满活力的经济",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-by word of mouth-150",
+    "unit": 3,
+    "word": "by word of mouth",
+    "meaning": "口口相传",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-virtually-151",
+    "unit": 3,
+    "word": "virtually",
+    "meaning": "几乎；实际上",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-transfer-152",
+    "unit": 3,
+    "word": "transfer",
+    "meaning": "转移；转让",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-debate-153",
+    "unit": 3,
+    "word": "debate",
+    "meaning": "辩论",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-liberal-154",
+    "unit": 3,
+    "word": "liberal",
+    "meaning": "自由主义的；宽松的",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-structural-155",
+    "unit": 3,
+    "word": "structural",
+    "meaning": "结构性的",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-restore-156",
+    "unit": 3,
+    "word": "restore",
+    "meaning": "恢复",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-regulation-157",
+    "unit": 3,
+    "word": "regulation",
+    "meaning": "规定；监管",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-minor-158",
+    "unit": 3,
+    "word": "minor",
+    "meaning": "次要的；较小的",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-implied-159",
+    "unit": 3,
+    "word": "implied",
+    "meaning": "暗含的",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-percentage-160",
+    "unit": 3,
+    "word": "percentage",
+    "meaning": "百分比",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-an increasingly fierce debate-161",
+    "unit": 3,
+    "word": "an increasingly fierce debate",
+    "meaning": "越来越激烈的辩论",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-debate raging over-162",
+    "unit": 3,
+    "word": "debate raging over",
+    "meaning": "围绕……激烈进行的辩论",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-a rising tide of…-163",
+    "unit": 3,
+    "word": "a rising tide of…",
+    "meaning": "越来越多的……",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-the issue is…-164",
+    "unit": 3,
+    "word": "the issue is…",
+    "meaning": "主要问题是……",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-a pool of unemployed workers-165",
+    "unit": 3,
+    "word": "a pool of unemployed workers",
+    "meaning": "一群失业工人",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-address the issue-166",
+    "unit": 3,
+    "word": "address the issue",
+    "meaning": "考虑/处理问题",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-the opposing side-167",
+    "unit": 3,
+    "word": "the opposing side",
+    "meaning": "反对方",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-the depressed demand-168",
+    "unit": 3,
+    "word": "the depressed demand",
+    "meaning": "需求不足",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-a minor side issue-169",
+    "unit": 3,
+    "word": "a minor side issue",
+    "meaning": "旁枝末节",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-qualified workers-170",
+    "unit": 3,
+    "word": "qualified workers",
+    "meaning": "合适/合格的工人",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-make up a percentage of…-171",
+    "unit": 3,
+    "word": "make up a percentage of…",
+    "meaning": "构成……比例",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-a tight supply of…-172",
+    "unit": 3,
+    "word": "a tight supply of…",
+    "meaning": "……供应紧张",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-an excess of…-173",
+    "unit": 3,
+    "word": "an excess of…",
+    "meaning": "……过多",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-the driving factor-174",
+    "unit": 3,
+    "word": "the driving factor",
+    "meaning": "推动因素",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-since day one-175",
+    "unit": 3,
+    "word": "since day one",
+    "meaning": "从一开始",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-growth picking up-176",
+    "unit": 3,
+    "word": "growth picking up",
+    "meaning": "增长开始/加速",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "3-the bursting of … bubble-177",
+    "unit": 3,
+    "word": "the bursting of … bubble",
+    "meaning": "……泡沫破裂",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 3 Voc.docx"
+  },
+  {
+    "id": "4-symbol-178",
+    "unit": 4,
+    "word": "symbol",
+    "meaning": "符号；象征",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-equate-179",
+    "unit": 4,
+    "word": "equate",
+    "meaning": "等同于",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-mutual-180",
+    "unit": 4,
+    "word": "mutual",
+    "meaning": "相互的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-conflicts-181",
+    "unit": 4,
+    "word": "conflicts",
+    "meaning": "冲突",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-initial-182",
+    "unit": 4,
+    "word": "initial",
+    "meaning": "最初的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-intense-183",
+    "unit": 4,
+    "word": "intense",
+    "meaning": "强烈的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-acquired-184",
+    "unit": 4,
+    "word": "acquired",
+    "meaning": "获得的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-prospective-185",
+    "unit": 4,
+    "word": "prospective",
+    "meaning": "预期的；未来的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-prime-186",
+    "unit": 4,
+    "word": "prime",
+    "meaning": "主要的；首要的",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-objectives-187",
+    "unit": 4,
+    "word": "objectives",
+    "meaning": "目标",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-attachment-188",
+    "unit": 4,
+    "word": "attachment",
+    "meaning": "依恋；附属物",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-skeptical-189",
+    "unit": 4,
+    "word": "skeptical",
+    "meaning": "怀疑的",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-arising-190",
+    "unit": 4,
+    "word": "arising",
+    "meaning": "出现；产生",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-demonstrates-191",
+    "unit": 4,
+    "word": "demonstrates",
+    "meaning": "证明；展示",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-encountered-192",
+    "unit": 4,
+    "word": "encountered",
+    "meaning": "遇到；遭遇",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-cultivating-193",
+    "unit": 4,
+    "word": "cultivating",
+    "meaning": "培养",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-alien-194",
+    "unit": 4,
+    "word": "alien",
+    "meaning": "陌生的；外来的",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-acquiring-195",
+    "unit": 4,
+    "word": "acquiring",
+    "meaning": "获取；习得",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-anew-196",
+    "unit": 4,
+    "word": "anew",
+    "meaning": "重新",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-intensely worrying-197",
+    "unit": 4,
+    "word": "intensely worrying",
+    "meaning": "极度令人焦虑的",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-awash with change-198",
+    "unit": 4,
+    "word": "awash with change",
+    "meaning": "充满变化",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-shape our lives for the better-199",
+    "unit": 4,
+    "word": "shape our lives for the better",
+    "meaning": "塑造我们的生活使之更好",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-the prime concern-200",
+    "unit": 4,
+    "word": "the prime concern",
+    "meaning": "主要关注点",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-a passing encounter-201",
+    "unit": 4,
+    "word": "a passing encounter",
+    "meaning": "擦肩而过；短暂相遇",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-intense feelings-202",
+    "unit": 4,
+    "word": "intense feelings",
+    "meaning": "强烈的感情",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-a mutual attachment-203",
+    "unit": 4,
+    "word": "a mutual attachment",
+    "meaning": "相互依恋",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-self-evident-204",
+    "unit": 4,
+    "word": "self-evident",
+    "meaning": "不言而喻；不证自明的",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-a matter of chance / luck-205",
+    "unit": 4,
+    "word": "a matter of chance / luck",
+    "meaning": "运气而已",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-have little / no say in… / have a say in…-206",
+    "unit": 4,
+    "word": "have little / no say in… / have a say in…",
+    "meaning": "对……没有/有发言权",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-a barrier to…-207",
+    "unit": 4,
+    "word": "a barrier to…",
+    "meaning": "……的障碍",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-see the world in terms of…-208",
+    "unit": 4,
+    "word": "see the world in terms of…",
+    "meaning": "以……看世界",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-cultivating the imagination-209",
+    "unit": 4,
+    "word": "cultivating the imagination",
+    "meaning": "培养想象力",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-acquire knowledge-210",
+    "unit": 4,
+    "word": "acquire knowledge",
+    "meaning": "获取知识",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-break away / free from…-211",
+    "unit": 4,
+    "word": "break away / free from…",
+    "meaning": "挣脱……",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-consequently-212",
+    "unit": 4,
+    "word": "consequently",
+    "meaning": "因此；结果",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-attributable-213",
+    "unit": 4,
+    "word": "attributable",
+    "meaning": "可归因于",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-prohibited-214",
+    "unit": 4,
+    "word": "prohibited",
+    "meaning": "被禁止的",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-distributed-215",
+    "unit": 4,
+    "word": "distributed",
+    "meaning": "分布的",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-constraint-216",
+    "unit": 4,
+    "word": "constraint",
+    "meaning": "约束；限制",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-investing-217",
+    "unit": 4,
+    "word": "investing",
+    "meaning": "投资",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-promote-218",
+    "unit": 4,
+    "word": "promote",
+    "meaning": "促进；提升",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-compatible-219",
+    "unit": 4,
+    "word": "compatible",
+    "meaning": "兼容的；相容的",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-reveals-220",
+    "unit": 4,
+    "word": "reveals",
+    "meaning": "揭示",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-commitment-221",
+    "unit": 4,
+    "word": "commitment",
+    "meaning": "承诺；投入",
+    "type": "Academic vocabulary",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-a widely recognized fact-222",
+    "unit": 4,
+    "word": "a widely recognized fact",
+    "meaning": "普遍承认的事实",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-concentrated in different occupations-223",
+    "unit": 4,
+    "word": "concentrated in different occupations",
+    "meaning": "集中在不同职业",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-evenly distributed-224",
+    "unit": 4,
+    "word": "evenly distributed",
+    "meaning": "平均分布",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-gender composition-225",
+    "unit": 4,
+    "word": "gender composition",
+    "meaning": "性别组成",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-numerous studies-226",
+    "unit": 4,
+    "word": "numerous studies",
+    "meaning": "不少/大量研究",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-eradicate differences-227",
+    "unit": 4,
+    "word": "eradicate differences",
+    "meaning": "消除区别",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-remedy the gender pay gap-228",
+    "unit": 4,
+    "word": "remedy the gender pay gap",
+    "meaning": "改善工资性别差距",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-endorse a theory / explanation-229",
+    "unit": 4,
+    "word": "endorse a theory / explanation",
+    "meaning": "赞同/支持某理论/解释",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-apply a theory-230",
+    "unit": 4,
+    "word": "apply a theory",
+    "meaning": "运用理论",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-Central to this argument is…-231",
+    "unit": 4,
+    "word": "Central to this argument is…",
+    "meaning": "论点的中心是……",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-one’s primary allegiance is to…-232",
+    "unit": 4,
+    "word": "one’s primary allegiance is to…",
+    "meaning": "某人主要效忠于/对……尽责",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-undemanding jobs-233",
+    "unit": 4,
+    "word": "undemanding jobs",
+    "meaning": "要求不高的工作",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-tend to their household responsibilities-234",
+    "unit": 4,
+    "word": "tend to their household responsibilities",
+    "meaning": "尽到家庭责任",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-rear children-235",
+    "unit": 4,
+    "word": "rear children",
+    "meaning": "养儿育女",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-work continuously-236",
+    "unit": 4,
+    "word": "work continuously",
+    "meaning": "持续工作",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-realize the return on investment in…-237",
+    "unit": 4,
+    "word": "realize the return on investment in…",
+    "meaning": "实现……投资回报",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-on grounds of… / on the grounds that…-238",
+    "unit": 4,
+    "word": "on grounds of… / on the grounds that…",
+    "meaning": "以……为理由",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-dispute the claim that…-239",
+    "unit": 4,
+    "word": "dispute the claim that…",
+    "meaning": "反驳……说法",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-sex discrimination-240",
+    "unit": 4,
+    "word": "sex discrimination",
+    "meaning": "性别歧视",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "4-competing explanations-241",
+    "unit": 4,
+    "word": "competing explanations",
+    "meaning": "不同的观点/解释",
+    "type": "Collocation / phrase",
+    "text": "Text B",
+    "source": "Key to Unit 4 Voc.docx"
+  },
+  {
+    "id": "9-hypothesis-242",
+    "unit": 9,
+    "word": "hypothesis",
+    "meaning": "假设",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-formulating-243",
+    "unit": 9,
+    "word": "formulating",
+    "meaning": "构建；形成；制定",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-conclusive-244",
+    "unit": 9,
+    "word": "conclusive",
+    "meaning": "确凿的；决定性的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-revelations-245",
+    "unit": 9,
+    "word": "revelations",
+    "meaning": "揭示；启示",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-methodological-246",
+    "unit": 9,
+    "word": "methodological",
+    "meaning": "方法论的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-diverse-247",
+    "unit": 9,
+    "word": "diverse",
+    "meaning": "多样的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-precision-248",
+    "unit": 9,
+    "word": "precision",
+    "meaning": "精确度",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-variables-249",
+    "unit": 9,
+    "word": "variables",
+    "meaning": "变量",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-conceptual-250",
+    "unit": 9,
+    "word": "conceptual",
+    "meaning": "概念的",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-clarity-251",
+    "unit": 9,
+    "word": "clarity",
+    "meaning": "清晰；明确",
+    "type": "Academic vocabulary",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-policies implemented-252",
+    "unit": 9,
+    "word": "policies implemented",
+    "meaning": "政策被实施",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-economic conditions-253",
+    "unit": 9,
+    "word": "economic conditions",
+    "meaning": "经济状况",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-yield results-254",
+    "unit": 9,
+    "word": "yield results",
+    "meaning": "产生结果",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-military stand-off-255",
+    "unit": 9,
+    "word": "military stand-off",
+    "meaning": "军事对峙",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-moral virtues-256",
+    "unit": 9,
+    "word": "moral virtues",
+    "meaning": "道德美德",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-fundamental concepts-257",
+    "unit": 9,
+    "word": "fundamental concepts",
+    "meaning": "基本概念",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-construct a theory-258",
+    "unit": 9,
+    "word": "construct a theory",
+    "meaning": "构建理论",
+    "type": "Collocation / phrase",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-examines-259",
+    "unit": 9,
+    "word": "examines",
+    "meaning": "考察；检查",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-investigates-260",
+    "unit": 9,
+    "word": "investigates",
+    "meaning": "调查；研究",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-fundamental-261",
+    "unit": 9,
+    "word": "fundamental",
+    "meaning": "根本的；基本的",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-implemented-262",
+    "unit": 9,
+    "word": "implemented",
+    "meaning": "实施的",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-genuine-263",
+    "unit": 9,
+    "word": "genuine",
+    "meaning": "真实的；真诚的",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-emulate-264",
+    "unit": 9,
+    "word": "emulate",
+    "meaning": "模仿；效仿",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-construct-265",
+    "unit": 9,
+    "word": "construct",
+    "meaning": "构建",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-formulate-266",
+    "unit": 9,
+    "word": "formulate",
+    "meaning": "形成；制定",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-yields-267",
+    "unit": 9,
+    "word": "yields",
+    "meaning": "产生；带来",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  },
+  {
+    "id": "9-operationalize-268",
+    "unit": 9,
+    "word": "operationalize",
+    "meaning": "操作化；使可操作化",
+    "type": "Formal English",
+    "text": "Text A",
+    "source": "Key to Unit 9 Voc.docx"
+  }
+]
